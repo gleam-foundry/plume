@@ -35,4 +35,8 @@ gleam test --target javascript
 
 The toolchain versions are in `.tool-versions` (asdf).
 
-Licence: not chosen yet.
+## License
+
+MIT License - Copyright (c) 2026 Antonio Ognio
+
+Made with ❤ from 🇵🇪. El Perú es clave 🔑.
